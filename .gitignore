@@ -1,0 +1,19 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Build / dist folders
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+
+# PyInstaller files
+*.spec
+
+# IDE files (optional)
+.vscode/
+.idea/
